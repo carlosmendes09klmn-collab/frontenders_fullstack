@@ -9,8 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="shortcut icon" href="img/favicon.png" type="image/png">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="/static/img/favicon.png" type="image/png">
+    <link rel="stylesheet" href="/static/css/style.css">
     <title>Boot[B]Pad</title>
 </head>
 
@@ -47,7 +47,7 @@
                     <ul class="navbar-nav order-1 order-md-2">
                         <li class="nav-item m-0 p-0 ps-4 ps-md-0">
                             <a class="nav-link d-flex align-items-center m-0 p-0" href="javascript:void(0)" id="userInOutLink" title="Login pelo Google">
-                                <img src="img/user.png" alt="Logue-se com o Google" class="rounded-circle avatar-sm">
+                                <img src="/static/img/user.png" alt="Logue-se com o Google" class="rounded-circle avatar-sm">
                                 <span class="d-md-none ms-3">Login</span>
                             </a>
                         </li>
@@ -58,19 +58,7 @@
     </nav>
 
     <main class="container mt-5 p-4 bg-white flex-grow-1">
-
-        <h2>Título</h2>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestias ex mollitia ut itaque iusto minima perferendis quis expedita enim beatae maiores, quasi suscipit, necessitatibus sunt doloribus doloremque libero? Mollitia, obcaecati.</p>
-        <ul>
-            <li><a href="javascript:void(0)">Link 1</a></li>
-            <li><a href="javascript:void(0)">Link 2</a></li>
-            <li><a href="javascript:void(0)">Link 3</a></li>
-            <li><a href="javascript:void(0)">Link 4</a></li>
-        </ul>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestias ex mollitia ut itaque iusto minima perferendis quis expedita enim beatae maiores, quasi suscipit, necessitatibus sunt doloribus doloremque libero? Mollitia, obcaecati.</p>
-        <p class="text-center"><img src="https://lipsum.app/random/400x200" alt="Imagem aleatória"></p>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestias ex mollitia ut itaque iusto minima perferendis quis expedita enim beatae maiores, quasi suscipit, necessitatibus sunt doloribus doloremque libero? Mollitia, obcaecati.</p>
-
+        {% block content %}{% endblock %}
     </main>
 
     <footer class="bg-dark text-light">
@@ -123,8 +111,8 @@
     <!-- Mantenha essa linha abaixo somente para persistência no Firebase Firestore -->
     <script src="https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore-compat.js"></script>
     <!-- A configuração do Firebase deve ser "injetada" neste arquivo -->
-    <script src="js/firebaseConfig.js"></script>
-    <script src="js/script.js"></script>
+    <script src="/static/js/firebaseConfig.js"></script>
+    <script src="/static/js/script.js"></script>
 </body>
 
 </html>
